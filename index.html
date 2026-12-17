@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ওয়ারিশ সনদপত্রের আবেদন মেকার বাংলাদেশ | Warish Certificate Application Maker — Easy CV BD</title>
+<meta name="description" content="ওয়ারিশ সনদপত্রের আবেদনপত্র সহজে তৈরি করুন — আবেদনকারী ও মৃত ব্যক্তির পূর্ণ তথ্য, ওয়ারিশগণের তালিকা, আবেদনের উদ্দেশ্য, সংযুক্ত কাগজপত্র ও সাক্ষীর স্বাক্ষরের জায়গাসহ লাইভ প্রিভিউ, কপি ও A4 প্রিন্ট। Warish (legal heir) certificate application maker for Bangladesh.">
+<link rel="canonical" href="https://easycvbd.github.io/warish-certificate-application-maker-bangladesh/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ওয়ারিশ সনদপত্রের আবেদন মেকার বাংলাদেশ | Warish Certificate Application Maker">
+<meta property="og:description" content="ওয়ারিশ সনদপত্রের আবেদনপত্রের খসড়া তৈরি করুন — আবেদনকারী, মৃত ব্যক্তি ও ওয়ারিশগণের তথ্য, সংযুক্তি ও সাক্ষীর স্বাক্ষরসহ লাইভ প্রিভিউ ও A4 প্রিন্ট।">
+<meta property="og:url" content="https://easycvbd.github.io/warish-certificate-application-maker-bangladesh/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="ওয়ারিশ সনদপত্রের আবেদন মেকার বাংলাদেশ | Warish Certificate Application Maker">
+<meta name="twitter:description" content="ওয়ারিশ সনদপত্রের আবেদনপত্রের খসড়া তৈরি করুন — আবেদনকারী, মৃত ব্যক্তি ও ওয়ারিশগণের তথ্য, সংযুক্তি ও সাক্ষীর স্বাক্ষরসহ লাইভ প্রিভিউ ও A4 প্রিন্ট।">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:"Noto Sans Bengali","Hind Siliguri",system-ui,sans-serif;background:#eef2f7;color:#1c2733;line-height:1.55}
+header{background:linear-gradient(135deg,#0b4f6c,#12805c);color:#fff;padding:28px 18px;text-align:center}
+header h1{margin:0 0 8px;font-size:clamp(22px,4vw,34px)}
+header p{margin:0 auto;max-width:820px;opacity:.95}
+.wrap{max-width:1280px;margin:0 auto;padding:18px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+@media(max-width:900px){.grid{grid-template-columns:1fr}}
+.card{background:#fff;border-radius:14px;padding:18px;box-shadow:0 2px 10px rgba(16,42,67,.08);margin-bottom:18px}
+.card h2{margin:0 0 12px;font-size:19px;color:#0b4f6c;border-bottom:2px solid #e3edf5;padding-bottom:8px}
+.f{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:560px){.f{grid-template-columns:1fr}}
+label{display:block;font-size:13.5px;font-weight:600;margin-bottom:8px}
+label span{display:block;margin-bottom:4px;color:#33475b}
+input,select,textarea{width:100%;padding:9px 10px;border:1px solid #c4d2df;border-radius:8px;font:inherit;font-size:14.5px;background:#fbfdff}
+textarea{min-height:64px;resize:vertical}
+.full{grid-column:1/-1}
+.checks label{font-weight:400;display:flex;gap:8px;align-items:flex-start}
+.checks input{width:auto;margin-top:4px}
+.heir{border:1px solid #e3edf5;border-radius:10px;padding:12px 12px 4px;margin-bottom:12px;background:#fbfdff}
+.heir h3{margin:0 0 10px;font-size:15px;color:#0b4f6c}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+button{border:0;border-radius:9px;padding:11px 18px;font:inherit;font-weight:700;cursor:pointer;background:#12805c;color:#fff}
+button.alt{background:#0b4f6c}
+button.small{padding:8px 14px;font-size:14px}
+button:hover{opacity:.92}
+.preview-wrap{position:sticky;top:14px}
+@media(max-width:900px){.preview-wrap{position:static}}
+#preview{background:#fff;border:1px solid #d7e1ec;border-radius:6px;padding:34px 38px;font-family:"Noto Serif Bengali","Noto Sans Bengali",serif;font-size:15.5px;line-height:1.75;color:#111;box-shadow:0 2px 12px rgba(16,42,67,.10)}
+#preview h3{text-align:center;margin:0 0 4px;font-size:19px;text-decoration:underline}
+#preview .sub{text-align:center;margin:0 0 14px;font-size:14px}
+#preview p{margin:0 0 10px;text-align:justify}
+#preview table{width:100%;border-collapse:collapse;margin:8px 0 12px;font-size:14.5px}
+#preview th,#preview td{border:1px solid #555;padding:5px 8px;text-align:left;vertical-align:top}
+#preview th{background:#f2f5f8;width:38%}
+#preview table.heirs th{width:auto}
+#preview table.heirs{font-size:14px}
+#preview .smallnote{font-size:13.5px;color:#333}
+.sigrow{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:34px}
+.sig{font-size:14.5px}
+.sig .line{border-top:1px solid #111;margin-top:44px;padding-top:5px}
+.note{background:#fff8e6;border:1px solid #f0d48a;border-radius:10px;padding:12px 14px;font-size:14px}
+.faq h3{margin:16px 0 4px;font-size:16px;color:#0b4f6c}
+.faq p{margin:0}
+footer{text-align:center;padding:22px 14px 34px;color:#486175;font-size:14px}
+a{color:#0b6e8c}
+@media print{
+  body{background:#fff}
+  header,.formcol,.btns,.faqcard,footer,.note{display:none!important}
+  .wrap{padding:0;max-width:none}
+  .grid{display:block}
+  .preview-wrap{position:static}
+  #preview{border:0;box-shadow:none;border-radius:0;padding:0;font-size:11pt;line-height:1.5}
+  #preview p{margin-bottom:7px}
+  #preview table{font-size:10.5pt;margin:6px 0 9px}
+  #preview th,#preview td{padding:3px 7px}
+  #preview table.heirs{font-size:10pt}
+  #preview .enc-list{columns:2;column-gap:28px}
+  .sigrow{margin-top:20px!important}
+  .sig .line{margin-top:32px}
+  .sigrow,.keep{page-break-inside:avoid}
+  #preview tr{page-break-inside:avoid}
+  @page{size:A4;margin:14mm 15mm}
+}
+</style>
+</head>
+<body>
+<header>
+<h1>ওয়ারিশ সনদপত্রের আবেদন মেকার</h1>
+<p>Warish Certificate Application Maker for Bangladesh — মৃত ব্যক্তির ওয়ারিশ সনদপত্রের জন্য ইউনিয়ন পরিষদ, পৌরসভা বা সিটি কর্পোরেশন বরাবর আবেদনপত্রের খসড়া তৈরি করুন। তথ্য লিখলেই ডান পাশে লাইভ প্রিভিউ দেখা যাবে; শেষে কপি করুন অথবা A4 সাইজে প্রিন্ট / PDF করুন।</p>
+</header>
+<div class="wrap">
+<div class="grid">
+<div class="formcol">
+
+<section class="card">
+<h2>১. আবেদনের তথ্য</h2>
+<div class="f">
+<label><span>আবেদনের তারিখ</span><input id="appDate" type="date"></label>
+<label><span>আবেদনের স্থান</span><input id="appPlace" placeholder="যেমন: সাভার, ঢাকা"></label>
+<label class="full"><span>বরাবর — যাঁর কাছে আবেদন করছেন</span>
+<select id="authority">
+<option>চেয়ারম্যান, ইউনিয়ন পরিষদ</option>
+<option>মেয়র, পৌরসভা</option>
+<option>ওয়ার্ড কাউন্সিলর, সিটি কর্পোরেশন</option>
+<option>অন্যান্য</option>
+</select></label>
+<label class="full"><span>অন্যান্য হলে লিখুন (ঐচ্ছিক)</span><input id="authorityOther" placeholder="কর্তৃপক্ষের পদবি ও অফিসের নাম"></label>
+<label><span>ইউনিয়ন / ওয়ার্ড / অফিসের নাম</span><input id="officeName" placeholder="যেমন: আমিনবাজার ইউনিয়ন পরিষদ / ৫ নং ওয়ার্ড"></label>
+<label><span>উপজেলা / থানা</span><input id="officeUpazila" placeholder="যেমন: সাভার"></label>
+<label><span>জেলা</span><input id="officeDistrict" placeholder="যেমন: ঢাকা"></label>
+<label class="full"><span>সনদপত্রের উদ্দেশ্য</span>
+<select id="purpose">
+<option>জমির নামজারি (মিউটেশন)</option>
+<option>ব্যাংক হিসাব / সঞ্চয়পত্র</option>
+<option>পেনশন / চাকরি-সংক্রান্ত কাজ</option>
+<option>আদালত / আইনি কাজ</option>
+<option>অন্যান্য</option>
+</select></label>
+<label class="full"><span>অন্যান্য উদ্দেশ্য হলে লিখুন (ঐচ্ছিক)</span><input id="purposeOther" placeholder="উদ্দেশ্যের বিবরণ"></label>
+<label class="full"><span>উদ্দেশ্যের বিস্তারিত (ঐচ্ছিক)</span><textarea id="purposeDetails" placeholder="যেমন: মৃত পিতার নামে থাকা জমি ওয়ারিশগণের নামে নামজারি করার জন্য এই সনদপত্র প্রয়োজন — নিজের ভাষায় লিখুন"></textarea></label>
+</div>
+</section>
+
+<section class="card">
+<h2>২. আবেদনকারীর তথ্য</h2>
+<div class="f">
+<label><span>পূর্ণ নাম *</span><input id="aName" placeholder="আবেদনকারীর নাম"></label>
+<label><span>পিতার নাম</span><input id="aFather"></label>
+<label><span>মাতার নাম</span><input id="aMother"></label>
+<label><span>স্বামী/স্ত্রীর নাম (প্রযোজ্য হলে)</span><input id="aSpouse"></label>
+<label><span>মৃত ব্যক্তির সঙ্গে সম্পর্ক</span><input id="aRelation" placeholder="যেমন: ছেলে / মেয়ে / স্ত্রী / স্বামী"></label>
+<label><span>জাতীয় পরিচয়পত্র নম্বর (ঐচ্ছিক)</span><input id="aNid"></label>
+<label><span>মোবাইল নম্বর</span><input id="aMobile" placeholder="01XXXXXXXXX"></label>
+<label class="full"><span>বর্তমান ঠিকানা</span><textarea id="aPresent" placeholder="বাসা/হোল্ডিং, রোড, গ্রাম/এলাকা, ডাকঘর, উপজেলা, জেলা"></textarea></label>
+<label class="full"><span>স্থায়ী ঠিকানা</span><textarea id="aPermanent" placeholder="গ্রাম, ডাকঘর, উপজেলা, জেলা"></textarea></label>
+</div>
+</section>
+
+<section class="card">
+<h2>৩. মৃত ব্যক্তির তথ্য</h2>
+<div class="f">
+<label><span>পূর্ণ নাম *</span><input id="dName" placeholder="মৃত ব্যক্তির নাম"></label>
+<label><span>পিতার নাম</span><input id="dFather"></label>
+<label><span>মাতার নাম</span><input id="dMother"></label>
+<label><span>স্বামী/স্ত্রীর নাম (প্রযোজ্য হলে)</span><input id="dSpouse"></label>
+<label><span>মৃত্যুর তারিখ</span><input id="dDeathDate" type="date"></label>
+<label><span>মৃত্যুর স্থান</span><input id="dDeathPlace" placeholder="যেমন: নিজ বাসভবন, সাভার / হাসপাতালের নাম"></label>
+<label><span>মৃত্যু নিবন্ধন নম্বর (ঐচ্ছিক)</span><input id="dDeathReg"></label>
+<label><span>জাতীয় পরিচয়পত্র নম্বর (ঐচ্ছিক)</span><input id="dNid"></label>
+<label><span>পেশা (ঐচ্ছিক)</span><input id="dOccupation" placeholder="যেমন: কৃষক / চাকরিজীবী / ব্যবসায়ী"></label>
+<label class="full"><span>মৃত্যুকালীন / সর্বশেষ ঠিকানা</span><textarea id="dAddress" placeholder="গ্রাম/এলাকা, ডাকঘর, উপজেলা, জেলা"></textarea></label>
+</div>
+</section>
+
+<section class="card">
+<h2>৪. ওয়ারিশগণের তালিকা</h2>
+<p style="font-size:13.5px;color:#486175;margin-top:0">মৃত ব্যক্তির সব ওয়ারিশের নাম একে একে লিখুন। যাঁদের তথ্য লিখবেন, প্রিভিউর টেবিলে শুধু তাঁদের নামই আসবে। বয়স, পরিচয়পত্র নম্বর ও মোবাইল ঐচ্ছিক।</p>
+<div id="heirRows"></div>
+<button type="button" class="alt small" id="addHeirBtn">আরও ওয়ারিশ যোগ করুন</button>
+</section>
+
+<section class="card">
+<h2>৫. ঘোষণা / পটভূমি</h2>
+<div class="f">
+<label class="full"><span>বিশেষ কোনো তথ্য থাকলে লিখুন (ঐচ্ছিক)</span><textarea id="declaration" placeholder="যেমন: মৃত ব্যক্তির অন্য কোনো স্ত্রী/স্বামী বা সন্তান নেই; ওয়ারিশগণের মধ্যে কেউ নাবালক থাকলে তাঁর অভিভাবকের তথ্য — নিজের ভাষায় লিখুন"></textarea></label>
+</div>
+<p style="font-size:13.5px;color:#486175;margin-bottom:0">প্রিভিউতে তথ্য সত্য হওয়ার একটি সাধারণ ঘোষণা-বাক্য নিজে থেকেই যোগ হবে।</p>
+</section>
+
+<section class="card">
+<h2>৬. সংযুক্ত কাগজপত্র ও অনুলিপি</h2>
+<p style="font-size:13.5px;color:#486175;margin-top:0">আপনার ক্ষেত্রে যেসব কাগজ সংযুক্ত করছেন সেগুলোতে টিক দিন। অফিস ও ক্ষেত্র অনুযায়ী প্রয়োজনীয় কাগজ ভিন্ন হতে পারে — জমা দেওয়ার আগে সংশ্লিষ্ট অফিস থেকে জেনে নিন।</p>
+<div class="checks f">
+<label><input type="checkbox" class="enc" value="মৃত ব্যক্তির মৃত্যু সনদপত্রের অনুলিপি"> মৃত্যু সনদপত্রের অনুলিপি</label>
+<label><input type="checkbox" class="enc" value="মৃত্যু নিবন্ধন সনদের অনুলিপি"> মৃত্যু নিবন্ধন সনদ</label>
+<label><input type="checkbox" class="enc" value="আবেদনকারীর জাতীয় পরিচয়পত্রের অনুলিপি"> আবেদনকারীর পরিচয়পত্রের অনুলিপি</label>
+<label><input type="checkbox" class="enc" value="মৃত ব্যক্তির জাতীয় পরিচয়পত্রের অনুলিপি"> মৃত ব্যক্তির পরিচয়পত্রের অনুলিপি</label>
+<label><input type="checkbox" class="enc" value="ওয়ারিশগণের জাতীয় পরিচয়পত্র / জন্ম নিবন্ধনের অনুলিপি"> ওয়ারিশগণের পরিচয়পত্র / জন্ম নিবন্ধন</label>
+<label><input type="checkbox" class="enc" value="আবেদনকারীর ছবি"> আবেদনকারীর ছবি</label>
+<label><input type="checkbox" class="enc" value="খতিয়ান / দলিলের অনুলিপি"> খতিয়ান / দলিলের অনুলিপি</label>
+<label><input type="checkbox" class="enc" value="ব্যাংক হিসাব-সংক্রান্ত কাগজপত্র"> ব্যাংক হিসাব-সংক্রান্ত কাগজ</label>
+<label><input type="checkbox" class="enc" value="পেনশন / চাকরি-সংক্রান্ত কাগজপত্র"> পেনশন / চাকরি-সংক্রান্ত কাগজ</label>
+<label><input type="checkbox" class="enc" value="নিকাহনামা / কাবিননামার অনুলিপি (প্রযোজ্য ক্ষেত্রে)"> নিকাহনামা / কাবিননামার অনুলিপি</label>
+</div>
+<div class="f" style="margin-top:10px">
+<label class="full"><span>অন্যান্য সংযুক্তি (ঐচ্ছিক)</span><input id="encOther" placeholder="কমা দিয়ে আলাদা করে লিখুন"></label>
+<label class="full"><span>অনুলিপি যাঁদের দেওয়া হবে (ঐচ্ছিক)</span><input id="copyTo" placeholder="যেমন: উপজেলা ভূমি অফিস / ব্যাংক শাখা"></label>
+</div>
+</section>
+
+<section class="card">
+<h2>৭. সাক্ষী ১</h2>
+<div class="f">
+<label><span>পূর্ণ নাম</span><input id="w1Name"></label>
+<label><span>পিতার নাম</span><input id="w1Father"></label>
+<label><span>জাতীয় পরিচয়পত্র নম্বর (ঐচ্ছিক)</span><input id="w1Nid"></label>
+<label><span>মোবাইল নম্বর</span><input id="w1Mobile"></label>
+<label class="full"><span>ঠিকানা</span><textarea id="w1Address"></textarea></label>
+</div>
+</section>
+
+<section class="card">
+<h2>৮. সাক্ষী ২</h2>
+<div class="f">
+<label><span>পূর্ণ নাম</span><input id="w2Name"></label>
+<label><span>পিতার নাম</span><input id="w2Father"></label>
+<label><span>জাতীয় পরিচয়পত্র নম্বর (ঐচ্ছিক)</span><input id="w2Nid"></label>
+<label><span>মোবাইল নম্বর</span><input id="w2Mobile"></label>
+<label class="full"><span>ঠিকানা</span><textarea id="w2Address"></textarea></label>
+</div>
+</section>
+
+<div class="btns">
+<button type="button" onclick="window.print()">প্রিন্ট / PDF করুন</button>
+<button type="button" class="alt" id="copyBtn">লেখা কপি করুন</button>
+</div>
+<p class="note"><strong>খেয়াল করুন:</strong> এটি একটি সাধারণ আবেদনপত্রের ফরম্যাট মাত্র, আইনি পরামর্শ নয়। ওয়ারিশ সনদপত্রের নিয়ম, প্রয়োজনীয় কাগজপত্র ও ফি অফিস ও ক্ষেত্র অনুযায়ী ভিন্ন হতে পারে। আবেদন জমা দেওয়ার আগে আপনার ইউনিয়ন পরিষদ, পৌরসভা বা সিটি কর্পোরেশন অফিস থেকে হালনাগাদ তথ্য জেনে নিন এবং প্রয়োজনে আইনজীবী বা অভিজ্ঞ ব্যক্তির পরামর্শ নিন।</p>
+</div>
+
+<div class="preview-wrap">
+<div id="preview" aria-label="আবেদনপত্রের প্রিভিউ"></div>
+</div>
+</div>
+
+<section class="card faq faqcard" style="margin-top:18px">
+<h2>সাধারণ জিজ্ঞাসা (FAQ)</h2>
+<h3>ওয়ারিশ সনদপত্র কী?</h3>
+<p>কোনো ব্যক্তি মারা গেলে তাঁর আইনগত ওয়ারিশ কারা, তা উল্লেখ করে দেওয়া সনদপত্রকেই সাধারণভাবে ওয়ারিশ সনদপত্র বলা হয়। জমির নামজারি, ব্যাংক হিসাব, পেনশনসহ নানা কাজে এই সনদপত্র চাওয়া হতে পারে।</p>
+<h3>এই টুল দিয়ে কী করা যায়?</h3>
+<p>আবেদনকারী ও মৃত ব্যক্তির তথ্য, ওয়ারিশগণের তালিকা, আবেদনের উদ্দেশ্য এবং সংযুক্ত কাগজপত্রের তালিকাসহ একটি পরিষ্কার আবেদনপত্রের খসড়া তৈরি করা যায়। লাইভ প্রিভিউ দেখে ভুল ঠিক করে A4 সাইজে প্রিন্ট বা PDF করা যায়, আবার লেখা কপি করে অন্য কোথাও বসানোও যায়।</p>
+<h3>আবেদনপত্র কোথায় জমা দিতে হয়?</h3>
+<p>সাধারণত মৃত ব্যক্তি যে এলাকার বাসিন্দা ছিলেন, সেই এলাকার ইউনিয়ন পরিষদ, পৌরসভা বা সিটি কর্পোরেশন অফিসে আবেদন করা হয়। আপনার এলাকার সঠিক নিয়ম ও প্রয়োজনীয় কাগজপত্র সংশ্লিষ্ট অফিস থেকে জেনে নেওয়াই সবচেয়ে নিরাপদ, কারণ প্রয়োজনীয়তা অফিসভেদে ভিন্ন হতে পারে।</p>
+<h3>ওয়ারিশের তালিকায় কাদের নাম দিতে হবে?</h3>
+<p>মৃত ব্যক্তির সব ওয়ারিশের নাম দেওয়ার চেষ্টা করুন, যাতে পরে কেউ বাদ পড়েছেন বলে আপত্তি না ওঠে। কারো বয়স, পরিচয়পত্র নম্বর বা মোবাইল জানা না থাকলে ওই ঘর খালি রাখলেই চলবে। পাঁচজনের বেশি ওয়ারিশ থাকলে “আরও ওয়ারিশ যোগ করুন” বোতামে নতুন ঘর যোগ করা যাবে।</p>
+<h3>সাক্ষীর তথ্য কেন দেওয়া হয়েছে?</h3>
+<p>অনেক ক্ষেত্রে আবেদনপত্রের সঙ্গে সাক্ষীর নাম ও স্বাক্ষর রাখা হয়। তাই সাক্ষী ১ ও সাক্ষী ২-এর নাম, পিতার নাম, ঠিকানা, পরিচয়পত্র ও মোবাইলসহ স্বাক্ষর ও তারিখের জায়গা রাখা হয়েছে। প্রয়োজন না হলে ওই অংশ খালি রাখলেই চলবে।</p>
+<h3>আমার তথ্য কি কোথাও সংরক্ষিত হয়?</h3>
+<p>না। এই টুলটি সম্পূর্ণ আপনার ব্রাউজারেই চলে; লেখা তথ্য কোনো সার্ভারে পাঠানো বা সংরক্ষণ করা হয় না।</p>
+<h3>আরও দরকারি টুল কোথায় পাব?</h3>
+<p>CV, রেজুমে, কভার লেটারসহ নানা ক্যারিয়ার ও ডকুমেন্ট টুল পাবেন <a href="https://easycvbd.com/">Easy CV BD</a>-তে। সব টুলের তালিকা দেখুন <a href="https://easycvbd.com/tools.php">Easy CV BD Tools</a> পেজে।</p>
+</section>
+</div>
+<footer>তৈরি করেছে <a href="https://easycvbd.com/">Easy CV BD</a> — CV, রেজুমে ও ক্যারিয়ার-সহায়ক নানা অনলাইন টুল। এটি একটি সাধারণ ফরম্যাট, আইনি পরামর্শ নয়।</footer>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const v=(id,fb)=>{const t=($(id).value||'').trim();return t?esc(t):(fb||'..............................');};
+const raw=id=>($(id).value||'').trim();
+const BN='০১২৩৪৫৬৭৮৯';
+const bnNum=s=>String(s).replace(/[0-9]/g,d=>BN[d]);
+function fmtDate(id){const t=raw(id);if(!t)return '';const p=t.split('-');if(p.length!==3)return esc(t);return bnNum(p[2]+'/'+p[1]+'/'+p[0]);}
+let heirCount=0;
+function addHeir(){
+  if(heirCount>=10)return;
+  heirCount++;
+  const n=heirCount;
+  const div=document.createElement('div');
+  div.className='heir';
+  div.innerHTML='<h3>ওয়ারিশ '+bnNum(n)+'</h3><div class="f">'
+    +'<label><span>পূর্ণ নাম</span><input id="h'+n+'Name" placeholder="ওয়ারিশের নাম"></label>'
+    +'<label><span>মৃত ব্যক্তির সঙ্গে সম্পর্ক</span><input id="h'+n+'Relation" placeholder="যেমন: স্ত্রী / ছেলে / মেয়ে / পিতা / মাতা"></label>'
+    +'<label><span>বয়স (ঐচ্ছিক)</span><input id="h'+n+'Age" type="number" min="0" max="130" placeholder="যেমন: 35"></label>'
+    +'<label><span>জাতীয় পরিচয়পত্র / জন্ম নিবন্ধন নম্বর (ঐচ্ছিক)</span><input id="h'+n+'IdNo"></label>'
+    +'<label class="full"><span>মোবাইল নম্বর (ঐচ্ছিক)</span><input id="h'+n+'Mobile" placeholder="01XXXXXXXXX"></label>'
+    +'</div>';
+  $('heirRows').appendChild(div);
+  if(heirCount>=10)$('addHeirBtn').style.display='none';
+}
+for(let i=0;i<5;i++)addHeir();
+$('addHeirBtn').addEventListener('click',()=>{addHeir();update();});
+function personLine(prefix){
+  const bits=[];
+  if(raw(prefix+'Father'))bits.push('পিতা: '+v(prefix+'Father'));
+  if(raw(prefix+'Mother'))bits.push('মাতা: '+v(prefix+'Mother'));
+  return bits.join(', ');
+}
+function update(){
+  const authority=raw('authorityOther')?v('authorityOther'):esc(raw('authority'));
+  const purpose=raw('purposeOther')?v('purposeOther'):esc(raw('purpose'));
+  const enc=[...document.querySelectorAll('.enc:checked')].map(c=>c.value);
+  if(raw('encOther'))raw('encOther').split(',').map(s=>s.trim()).filter(Boolean).forEach(s=>enc.push(s));
+  const heirs=[];
+  for(let i=1;i<=heirCount;i++){
+    if(raw('h'+i+'Name'))heirs.push(i);
+  }
+  let h='';
+  h+='<h3>ওয়ারিশ সনদপত্রের জন্য আবেদনপত্র</h3>';
+  h+='<p class="sub">তারিখ: '+(fmtDate('appDate')||'..............................')+(raw('appPlace')?' &nbsp;|&nbsp; স্থান: '+v('appPlace'):'')+'</p>';
+  h+='<p>বরাবর,<br>'+authority
+    +(raw('officeName')?'<br>'+v('officeName'):'')
+    +'<br>উপজেলা / থানা: '+v('officeUpazila')
+    +'<br>জেলা: '+v('officeDistrict')+'</p>';
+  h+='<p><strong>বিষয়: মৃত '+v('dName')+'-এর ওয়ারিশ সনদপত্র প্রদানের আবেদন।</strong></p>';
+  h+='<p>জনাব,<br>সবিনয় নিবেদন এই যে, আমি <strong>'+v('aName')+'</strong>'
+    +(personLine('a')?', '+personLine('a'):'')
+    +(raw('aSpouse')?', স্বামী/স্ত্রী: '+v('aSpouse'):'')
+    +(raw('aRelation')?', মৃত ব্যক্তির '+v('aRelation'):'')
+    +(raw('aNid')?', জাতীয় পরিচয়পত্র নম্বর: '+bnNum(v('aNid')):'')
+    +(raw('aMobile')?', মোবাইল: '+bnNum(v('aMobile')):'')
+    +'। আমার বর্তমান ঠিকানা: '+v('aPresent')+' এবং স্থায়ী ঠিকানা: '+v('aPermanent')+'।</p>';
+  h+='<p>'+purpose+' কাজের জন্য আমার মৃত '+(raw('aRelation')?v('aRelation'):'আত্মীয়')+' <strong>'+v('dName')+'</strong>-এর ওয়ারিশ সনদপত্র প্রয়োজন। মৃত ব্যক্তির বিবরণ নিম্নরূপ:</p>';
+  h+='<table>';
+  const rows=[['মৃত ব্যক্তির নাম',v('dName')]];
+  if(raw('dFather'))rows.push(['পিতার নাম',v('dFather')]);
+  if(raw('dMother'))rows.push(['মাতার নাম',v('dMother')]);
+  if(raw('dSpouse'))rows.push(['স্বামী/স্ত্রীর নাম',v('dSpouse')]);
+  rows.push(['মৃত্যুর তারিখ',fmtDate('dDeathDate')||'..............................']);
+  if(raw('dDeathPlace'))rows.push(['মৃত্যুর স্থান',v('dDeathPlace')]);
+  if(raw('dDeathReg'))rows.push(['মৃত্যু নিবন্ধন নম্বর',bnNum(v('dDeathReg'))]);
+  if(raw('dNid'))rows.push(['জাতীয় পরিচয়পত্র নম্বর',bnNum(v('dNid'))]);
+  if(raw('dOccupation'))rows.push(['পেশা',v('dOccupation')]);
+  rows.push(['মৃত্যুকালীন / সর্বশেষ ঠিকানা',v('dAddress')]);
+  rows.forEach(r=>{h+='<tr><th>'+r[0]+'</th><td>'+r[1]+'</td></tr>';});
+  h+='</table>';
+  if(raw('purposeDetails'))h+='<p>'+v('purposeDetails')+'</p>';
+  h+='<p style="margin-bottom:4px"><strong>মৃত ব্যক্তির ওয়ারিশগণের তালিকা:</strong></p>';
+  h+='<table class="heirs"><tr><th>ক্রমিক</th><th>ওয়ারিশের নাম</th><th>মৃত ব্যক্তির সঙ্গে সম্পর্ক</th><th>বয়স</th><th>পরিচয়পত্র / জন্ম নিবন্ধন নম্বর</th><th>মোবাইল</th></tr>';
+  if(heirs.length){
+    heirs.forEach((i,idx)=>{
+      h+='<tr><td>'+bnNum(idx+1)+'</td><td>'+v('h'+i+'Name')+'</td><td>'+v('h'+i+'Relation','—')+'</td><td>'+(raw('h'+i+'Age')?bnNum(v('h'+i+'Age')):'—')+'</td><td>'+(raw('h'+i+'IdNo')?bnNum(v('h'+i+'IdNo')):'—')+'</td><td>'+(raw('h'+i+'Mobile')?bnNum(v('h'+i+'Mobile')):'—')+'</td></tr>';
+    });
+  }else{
+    for(let i=1;i<=3;i++)h+='<tr><td>'+bnNum(i)+'</td><td>..............................</td><td>....................</td><td>..........</td><td>..............................</td><td>..............................</td></tr>';
+  }
+  h+='</table>';
+  if(!heirs.length)h+='<p class="smallnote">উপরের টেবিলে মৃত ব্যক্তির সব ওয়ারিশের নাম, সম্পর্ক ও বয়স লিখুন।</p>';
+  if(raw('declaration'))h+='<p>'+v('declaration')+'</p>';
+  h+='<p>আমি এই মর্মে ঘোষণা করছি যে, উপরে দেওয়া তথ্য আমার জানামতে সত্য এবং উল্লেখিত ব্যক্তিগণই মৃত ব্যক্তির ওয়ারিশ। তথ্যে কোনো ভুল প্রমাণিত হলে তার দায়ভার আমার উপর বর্তাবে।</p>';
+  h+='<p>অতএব, মহোদয়ের নিকট বিনীত প্রার্থনা এই যে, প্রয়োজনীয় যাচাই-বাছাই শেষে মৃত '+v('dName')+'-এর ওয়ারিশ সনদপত্র প্রদান করার প্রয়োজনীয় ব্যবস্থা গ্রহণে আপনার সদয় মর্জি হয়।</p>';
+  if(enc.length){
+    h+='<div class="keep"><p style="margin-bottom:4px"><strong>সংযুক্ত কাগজপত্র:</strong></p><p class="enc-list" style="margin:0">'+enc.map((e,i)=>bnNum(i+1)+'. '+esc(e)).join('<br>')+'</p></div>';
+  }
+  if(raw('copyTo'))h+='<p style="margin-top:10px"><strong>অনুলিপি:</strong> '+v('copyTo')+'</p>';
+  h+='<div class="sigrow">';
+  h+='<div class="sig"><div class="line">আবেদনকারীর স্বাক্ষর</div>নাম: '+v('aName')+'<br>তারিখ: '+(fmtDate('appDate')||'..............................')+(raw('aMobile')?'<br>মোবাইল: '+bnNum(v('aMobile')):'')+'</div>';
+  h+='<div class="sig"><div class="line">সাক্ষী ১-এর স্বাক্ষর</div>নাম: '+v('w1Name')+(raw('w1Father')?'<br>পিতা: '+v('w1Father'):'')+(raw('w1Address')?'<br>ঠিকানা: '+v('w1Address'):'')+(raw('w1Nid')?'<br>জাতীয় পরিচয়পত্র: '+bnNum(v('w1Nid')):'')+(raw('w1Mobile')?'<br>মোবাইল: '+bnNum(v('w1Mobile')):'')+'<br>তারিখ: ..............................</div>';
+  h+='</div>';
+  h+='<div class="sigrow" style="margin-top:26px">';
+  h+='<div class="sig"><div class="line">সাক্ষী ২-এর স্বাক্ষর</div>নাম: '+v('w2Name')+(raw('w2Father')?'<br>পিতা: '+v('w2Father'):'')+(raw('w2Address')?'<br>ঠিকানা: '+v('w2Address'):'')+(raw('w2Nid')?'<br>জাতীয় পরিচয়পত্র: '+bnNum(v('w2Nid')):'')+(raw('w2Mobile')?'<br>মোবাইল: '+bnNum(v('w2Mobile')):'')+'<br>তারিখ: ..............................</div>';
+  h+='<div></div></div>';
+  $('preview').innerHTML=h;
+}
+document.addEventListener('input',update);
+document.addEventListener('change',update);
+$('copyBtn').addEventListener('click',async()=>{
+  const text=$('preview').innerText;
+  try{await navigator.clipboard.writeText(text);$('copyBtn').textContent='কপি হয়েছে ✓';}
+  catch(e){
+    const ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();
+    document.execCommand('copy');ta.remove();$('copyBtn').textContent='কপি হয়েছে ✓';
+  }
+  setTimeout(()=>$('copyBtn').textContent='লেখা কপি করুন',2000);
+});
+update();
+</script>
+</body>
+</html>
