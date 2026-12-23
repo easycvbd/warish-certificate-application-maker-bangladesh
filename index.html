@@ -78,6 +78,42 @@ a{color:#0b6e8c}
   #preview tr{page-break-inside:avoid}
   @page{size:A4;margin:14mm 15mm}
 }
+
+/* phone-responsive-fix-2026-12-23: screen only, print layout unchanged */
+@media screen and (max-width:640px){
+ html,body{overflow-x:hidden;max-width:100%}
+ header{padding:24px 14px}
+ header h1{font-size:23px;line-height:1.35;overflow-wrap:break-word}
+ header p{font-size:15px;line-height:1.6}
+ .wrap,section,section.info{padding-left:10px;padding-right:10px}
+ .wrap,.grid{display:block}
+ .wrap>*,.grid>*,.formcol,.preview-wrap{min-width:0;max-width:100%}
+ .card{padding:14px 12px}
+ fieldset{min-width:0;padding:10px 10px 14px}
+ legend{max-width:100%;overflow-wrap:break-word}
+ .row,.f{display:block}
+ .row>*,.f>*{min-width:0}
+ label{font-size:14.5px}
+ input,select,textarea{font-size:16px;min-height:44px;padding:11px 12px;max-width:100%}
+ textarea{min-height:76px}
+ input[type=checkbox],input[type=radio]{width:20px;height:20px;min-height:20px;flex:0 0 auto}
+ .check,.checks label,.toggle label{align-items:center;min-height:32px}
+ .actions,.btns{flex-direction:column;align-items:stretch}
+ button{width:100%;min-height:48px;margin:8px 0 0;font-size:16px}
+ .actions button,.btns button{margin:0}
+ #preview:not(.fit-measure){padding:18px 14px;font-size:15px;line-height:1.7;min-height:auto;overflow-wrap:break-word;word-break:break-word}
+ #preview:not(.fit-measure) h2,#preview:not(.fit-measure) h3{font-size:19px;line-height:1.45}
+ #preview:not(.fit-measure) table{width:100%;table-layout:fixed;font-size:13.5px}
+ #preview:not(.fit-measure) th,#preview:not(.fit-measure) td{padding:5px 6px;overflow-wrap:anywhere;word-break:break-word}
+ #preview:not(.fit-measure) table.heirs{font-size:12.5px}
+ #preview:not(.fit-measure) .siggrid,#preview:not(.fit-measure) .sigrow,#preview:not(.fit-measure) .partygrid{display:block}
+ #preview:not(.fit-measure) .siggrid>*,#preview:not(.fit-measure) .sigrow>*,#preview:not(.fit-measure) .partygrid>*{margin-bottom:18px}
+ #preview:not(.fit-measure) .sigline,#preview:not(.fit-measure) .sig .line{margin-top:36px}
+ #preview:not(.fit-measure) .point{padding-left:20px;text-indent:-20px}
+ details{padding:12px 14px}
+ a{overflow-wrap:anywhere}
+ img{max-width:100%;height:auto}
+}
 </style>
 </head>
 <body>
